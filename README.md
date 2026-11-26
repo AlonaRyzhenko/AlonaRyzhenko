@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Alyona
 
-<!--
-**AlonaRyzhenko/AlonaRyzhenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product designer for complex B2B products. I turn chaos into clear structure, build the design systems behind it, and work with AI from research to working code.
 
-Here are some ideas to get you started:
+**Portfolio:** [alyonaryzhenko.com](https://www.alyonaryzhenko.com)  
+**LinkedIn:** [Alyona Ryzhenko](https://www.linkedin.com/in/alyona-ryzhenko-76315b188/)  
+**Based in:** Kyiv, Ukraine
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+
+- Product UX/UI for enterprise fintech and B2B SaaS
+- Design systems: tokens, components, documentation and adoption
+- Design to code: from Figma to Next.js, with Claude Code and Figma MCP
+
+### On GitHub
+
+- [portfolio-code](https://github.com/AlonaRyzhenko/portfolio-code): the code behind my portfolio site, built with Next.js
